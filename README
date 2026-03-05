@@ -8,7 +8,7 @@
     Expected Output 560 12,2,9,1,32
 
 # How to Run on Browser
-    Link for the browser: 
+    Link for the browser: https://ahmadkismael.github.io/Elavator-simulator/
     Enter a Start floor number (12)
     Enter floors to visit numbers separated with comma (2,9,1,32)
     Click calculate
