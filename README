@@ -26,4 +26,4 @@
     
 
 # Summary
-    This project simulates an elevator traveling between floors and calculates the total travel time based on a constant of 10 time units per floor or seconds. I implemented it in JavaScript and made it runnable both in the browser and from the command line for easier review and discussion.
+This project simulates an elevator traveling between floors and calculates the total travel time based on a constant of 10 time units per floor or seconds. I implemented it in JavaScript and made it runnable both in the browser and from the command line for easier review and discussion.
