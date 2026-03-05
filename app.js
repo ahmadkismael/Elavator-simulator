@@ -75,6 +75,7 @@ runButton.addEventListener("click", function(){
     let totalTravelTime = 0;
 
     let floorsArray= floorsString.split(",");
+    //validation to check if the box is empty or the value is not a number
     if (startInput.value.trim() === "" || isNaN(start)) {
     result.textContent = "Please enter a valid start floor.";
     return;
@@ -89,6 +90,7 @@ runButton.addEventListener("click", function(){
         }
     }
 
+    // validation to checks if the input has spaces, not a number or incorrect values that uses commas
     for (let i = 0; i < floors.length; i++) {
     if (isNaN(floors[i])) {
         result.textContent = "Please enter valid floors using commas";

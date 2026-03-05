@@ -1,17 +1,29 @@
-Per our process, before interviewing we have all candidates complete an Elevator Project. Please see details and review the instructions below and complete the project accordingly.
+# Elevator simulator
+    Program Constants: Single floor travel time: 10
+    Inputs: [list of floors to visit] (e.g. elevator start=12 floor=2,9,1,32)
+    Outputs: [total travel time, floors visited in order] (e.g. 560 12,2,9,1,32)
 
-Elevator Project:
+# How to run on Node.JS if installed
+    node app.js start=12 floor=2,9,1,32
+    Expected Output 560 12,2,9,1,32
 
-•    Provide code that simulates an elevator. You are free to use any language.
+# How to Run on Browser
+    Link for the browser: 
+    Enter a Start floor number (12)
+    Enter floors to visit numbers separated with comma (2,9,1,32)
+    Click calculate
 
-•    Upload the completed project to GitHub (public) for discussion during interview.
 
-•    Document all assumptions and any features that weren’t implemented.
 
-•    The result should be an executable, or script, that can be run with the following inputs and generate the following outputs.
+# Assumptions that can become questions
+    the elevator goes through the floor in the exact order in the input
+    travel time is 10 sec or unit per floor moved 
+    no extra time added for stopping or when door opening and closing not counting passengers
+    floors are treated as whole number
+    same floor requests are allowed 
+    negative floors are not restricted
+    in the browser spaces floor list are trimmed
+    
 
-                Inputs: [list of floors to visit] (e.g. elevator start=12 floor=2,9,1,32)
-
-                Outputs: [total travel time, floors visited in order] (e.g. 560 12,2,9,1,32)
-
-                Program Constants: Single floor travel time: 10
+# Summary
+    This project simulates an elevator traveling between floors and calculates the total travel time based on a constant of 10 time units per floor or seconds. I implemented it in JavaScript and made it runnable both in the browser and from the command line for easier review and discussion.
